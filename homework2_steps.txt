@@ -1,0 +1,19 @@
+M14 Lesson 4 Homework 2 Steps
+program.py
+
+Link to finished project: https://projects.codewizardshq.com/i_m14_capstone_04/program.py
+
+##############
+#   Step 1   #
+##############
+
+Add your own enhancements to the game, such as: 
+
+-> Add new types of enemies or obstacles into the game
+
+-> Add more powerups, such as ones that make the player move faster
+
+-> Make the enemies speed up every level
+
+-> Or anything else you could think of!
+

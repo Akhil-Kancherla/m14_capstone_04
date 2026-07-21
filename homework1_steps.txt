@@ -1,0 +1,25 @@
+M14 Lesson 4 Homework 1 Steps
+program.py
+
+Link to finished project: https://projects.codewizardshq.com/i_m14_capstone_04/program.py
+
+##############
+#   Step 1   #
+##############
+
+Inside of the new_level() function, Create a conditional statement that determined if the level is above a certain value. 
+   -> This level number can be any integer that you would like.
+   -> Make sure this code is the last code in the new_level() function.
+
+##############
+#   Step 2   #
+##############
+
+Inside of that conditional statement, create a clear() function and use the add_text() function to say the player wins.
+
+##############
+#   Step 3   #
+##############
+
+Inside of the conditional statement, also position the text so it is centered
+

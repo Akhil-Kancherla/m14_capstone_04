@@ -1,0 +1,70 @@
+M14 Lesson 4 Exercise Steps
+program.py
+
+Link to finished project: https://projects.codewizardshq.com/i_m14_capstone_04/program.py
+
+##################
+#   Exercise 1   #
+##################
+
+Create the level text
+
+1. Create a variable called level and set it to 1.
+   -> Then, create a variable called level_text and set it to an add_text() function with a first argument 
+      containing an f-string of the level number and a second argument of 50.
+
+2. Use a position_element() function to make the level_text variable positioned however you want on the x and y-axis.
+
+##################
+#   Exercise 2   #
+##################
+
+Make logic for winning the game
+
+1. Create a variable called wizards_house and set it to an add_image() function using an image from the “images/houses” folder for the first argument.
+   -> The second argument will be about 100 for the size of the house.
+
+2. Use the position_element() function to make the wizards_house be positioned “right” on the x-axis and “bottom” on the y-axis.
+
+3. Use the check_collision() function to see if the wizard touches the wizards_house.
+   -> If it does, we will run a new function, called new_level.
+
+##################
+#   Exercise 3   #
+##################
+
+Add more enemies to every level
+
+1. Create a new function called new_level(). Then, pass in level as a global variable and increment level by 1.
+
+2. In new_level(), use the update_text() function with level_text as the first argument, and then the updated level as the second argument.
+   -> Use the position_element() function with arguments of wizard, start_x, and start_y to restart the wizard at the beginning when they switch levels.
+
+3. In new_level(), Use the add_enemy() function you had created before and pass in whichever arguments you would like. 
+   -> For example, you could use 300 for x, 400 for y, and “right” for the animate direction.
+
+##################
+#   Exercise 4   #
+##################
+
+Change the positions of the enemies
+
+1. under your wizardlib import, import the randint function from the random module.
+   -> In new_level(), Create a variable called random_x that uses randint() with arguments of 100 and 1000.
+   -> In new_level(), Make a random_y variable set to a randint() function with arguments of 100 and 600.
+
+2. Update the add_enemy() function that is inside of your new_level() function.
+   -> The first argument will be random_x, second is random_y, and third is your choice of “up”, “down”, “left”, or “right”.
+
+#################
+#     BONUS     #
+#################
+
+Make the enemies move in different directions
+
+1. In new_level() create a variable called random_direction and set it to randint() with arguments of 1 and 4.
+
+2. Create a conditional statement that determines if random_direction == 1, 2, 3 or else.
+   -> Then, inside of those if-elif-else statements, Create a direction variable that is either equal to “left”, “right”, “up”, or “down”.
+
+3. Update the add_enemy() function to have a third argument of direction.
